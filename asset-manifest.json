@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Nareks_Start/static/css/main.2de4d836.css",
+    "main.js": "/Nareks_Start/static/js/main.eaf47f3c.js",
+    "index.html": "/Nareks_Start/index.html",
+    "main.2de4d836.css.map": "/Nareks_Start/static/css/main.2de4d836.css.map",
+    "main.eaf47f3c.js.map": "/Nareks_Start/static/js/main.eaf47f3c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2de4d836.css",
+    "static/js/main.eaf47f3c.js"
+  ]
+}
